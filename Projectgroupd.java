@@ -508,6 +508,7 @@ success.setTitle("Success");
 success.setHeaderText(null);
 success.setContentText("Payment successful!");
 success.showAndWait();
+ paymentMessage.setText("");
 
 stage.setScene(dashboardScene);
 
